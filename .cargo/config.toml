@@ -1,0 +1,4 @@
+[env]
+# retour 0.3.1 / proxy-sys need nightly features (unboxed_closures, tuple_trait).
+# Allow them on the installed stable toolchain.
+RUSTC_BOOTSTRAP = "1"
